@@ -1,0 +1,60 @@
+/* Innovexa brand tokens — sampled from the live logo (logo-final.png):
+   dominant purple ≈ #682898, vivid purple ≈ #A000FF, crimson accent ≈ #C80850.
+   Live-site button purples: #783B9E / #700DB0. Dark neutrals are derived from the brand purple
+   to reproduce Aroganam's dark "navy" surface system. */
+:root {
+  --brand: #682898;
+  --brand-vivid: #a000ff;
+  --brand-soft: #783b9e;
+  --accent: #c80850;
+
+  --bg: #0d0716;
+  --bg-footer: #09050f;
+  --surface-top: #1a0f2b;
+  --surface: #120a1f;
+  --border: #2d1b47;
+  --border-hover: rgba(160, 0, 255, 0.55);
+
+  --text: #f8f6fc;
+  --text-muted: #cfc6df;
+  --text-dim: #9a8db3;
+
+  --grad-brand: linear-gradient(90deg, #682898, #a000ff);
+  --grad-text: linear-gradient(90deg, #c88bff, #ffffff 50%, #c80850);
+  --glow: 0 0 30px rgba(160, 0, 255, 0.4);
+  --glow-strong: 0 0 45px rgba(160, 0, 255, 0.7);
+
+  --font: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius-sm: 8px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --header-h: 66px;
+  --maxw: 1280px;
+}
+
+/* ---- Light theme (toggle in header; stored in localStorage as innovexa.theme) ---- */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #faf7ff;
+  --surface-top: #f1e8fb;
+  --surface: #ffffff;
+  --border: #e0d2f0;
+  --border-hover: rgba(104, 40, 152, 0.5);
+  --text: #1b1030;
+  --text-muted: #4b3f66;
+  --text-dim: #7a6e95;
+  --grad-text: linear-gradient(90deg, #682898, #c80850);
+  --glow: 0 6px 24px rgba(104, 40, 152, 0.22);
+  --glow-strong: 0 8px 30px rgba(104, 40, 152, 0.38);
+}
+/* Sections that sit on photography/dark art keep the dark palette inside the light theme. */
+:root[data-theme='light'] .hero,
+:root[data-theme='light'] .phero--bg,
+:root[data-theme='light'] .footer,
+:root[data-theme='light'] .cta {
+  --bg: #0d0716; --bg-footer: #09050f; --surface-top: #1a0f2b; --surface: #120a1f; --border: #2d1b47;
+  --text: #f8f6fc; --text-muted: #cfc6df; --text-dim: #9a8db3;
+  --grad-text: linear-gradient(90deg, #c88bff, #ffffff 50%, #c80850);
+  --glow: 0 0 30px rgba(160, 0, 255, 0.4);
+  color: var(--text);
+}

@@ -1,0 +1,5 @@
+# Innovexa – https://innovexa.in
+User-agent: *
+Allow: /
+
+Sitemap: https://innovexa.in/sitemap.xml

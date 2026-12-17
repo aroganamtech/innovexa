@@ -1,0 +1,27 @@
+{
+  "name": "innovexa-react",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev-all.mjs",
+    "dev:web": "vite --port 55764 --strictPort --host localhost",
+    "dev:erp": "node erp-backend/src/server.js",
+    "seo:generate": "node scripts/seo-generate.mjs",
+    "build": "node scripts/seo-generate.mjs && vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs && node scripts/seo-validate.mjs",
+    "preview": "vite preview --port 55764 --strictPort --host localhost",
+    "assets": "node scripts/download-assets.mjs",
+    "seo:validate": "node scripts/seo-validate.mjs"
+  },
+  "dependencies": {
+    "framer-motion": "^11.11.0",
+    "lucide-react": "^0.454.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.27.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.10"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/seo-services/",
+      "destination": "/digital-marketing-services/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
